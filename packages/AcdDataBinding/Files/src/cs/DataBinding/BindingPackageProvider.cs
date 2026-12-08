@@ -18,7 +18,7 @@ namespace AcdDataBinding.DataBinding {
 
 		#region Fields: Private
 
-		private static readonly Guid ToolPackageUId = new Guid("2b598af8-93f5-4daf-8e78-83c5c8a88cae");
+		private static readonly Guid ToolPackageUId = new Guid("06b2f9c5-2217-4cca-9749-77d954e77765");
 
 		#endregion
 
